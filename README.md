@@ -75,11 +75,14 @@ Every new commit to the configured publishing source triggers a Pages build and 
 ## 🗂️ Project structure
 
     student-toolkit-bd-/
+    ├── .editorconfig
     ├── .github/
     │   ├── ISSUE_TEMPLATE/
     │   │   ├── bug_report.yml
     │   │   └── feature_request.yml
     │   └── PULL_REQUEST_TEMPLATE.md
+    ├── .gitignore
+    ├── .nojekyll
     ├── 404.html
     ├── CHANGELOG.md
     ├── CODE_OF_CONDUCT.md
