@@ -120,7 +120,7 @@ else if(a==="calc-gpa")calcGpa();else if(a==="calc-att")calcAtt();else if(a==="m
 else if(a==="start")startTimer();else if(a==="reset"){timerRunning=false;timerEndAt=null;clearInterval(timerId);timerLeft=timerInitial;updateTimer()}
 else if(a==="toggle-task")toggleTask(b.dataset.id);else if(a==="delete-task")deleteTask(b.dataset.id);else if(a==="delete-note")deleteNote(b.dataset.id);
 });
-document.addEventListener("change",function(e){if(e.target&&e.target.classList&&e.target.classList.contains("subject-optional")&&e.target.checked){$(".subject-optional").forEach(function(box){if(box!==e.target)box.checked=false})}});
+document.addEventListener("change",function(e){if(e.target&&e.target.classList&&e.target.classList.contains("subject-optional")&&e.target.checked){$$(".subject-optional").forEach(function(box){if(box!==e.target)box.checked=false})}});
 document.addEventListener("submit",function(e){e.preventDefault();if(e.target.id==="taskForm"){var s=$("#taskInput").value.trim();if(s)addTask(s)}else if(e.target.id==="noteForm")addNote();else if(e.target.id==="examForm"){var name=$("#examName").value.trim(),date=$("#examDate").value;if(name&&date){save("exam",{name:name,date:date});say(t("examSaved"));render()}}});
 $("#lang").addEventListener("click",function(){lang=lang==="bn"?"en":"bn";save("lang",lang);render()});
 $("#theme").addEventListener("click",function(){document.body.classList.toggle("dark");save("dark",document.body.classList.contains("dark"));chrome()});
