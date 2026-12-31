@@ -56,6 +56,31 @@
 লাইভ ওয়েবসাইট:  
 **https://mhsupto7860.github.io/student-toolkit-bd-/**
 
+
+## 🗂️ Repository-র ফাইলগুলো
+
+    student-toolkit-bd-/
+    ├── .github/
+    │   ├── ISSUE_TEMPLATE/
+    │   │   ├── bug_report.yml
+    │   │   └── feature_request.yml
+    │   └── PULL_REQUEST_TEMPLATE.md
+    ├── .editorconfig
+    ├── .gitignore
+    ├── .nojekyll
+    ├── 404.html
+    ├── CHANGELOG.md
+    ├── CODE_OF_CONDUCT.md
+    ├── CONTRIBUTING.md
+    ├── favicon.svg
+    ├── index.html
+    ├── LICENSE
+    ├── README.md
+    ├── README_BN.md
+    └── SECURITY.md
+
+অ্যাপটি ইচ্ছাকৃতভাবেই framework-free রাখা হয়েছে। মূল UI, CSS এবং JavaScript **index.html**-এর মধ্যেই রয়েছে।
+
 ## 🔒 তোমার ডেটা ও গোপনীয়তা
 
 অ্যাপটি সরাসরি তোমার Browser-এ চলে। Tasks, notes, exam date, language ও theme preference Browser-এর **localStorage**-এ রাখা হয়।
