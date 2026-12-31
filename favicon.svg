@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Student Toolkit BD</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9188ff"/>
+      <stop offset="1" stop-color="#5148c6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="19" fill="url(#bg)"/>
+  <path d="M12 25.5 32 15l20 10.5L32 36 12 25.5Z" fill="#fff"/>
+  <path d="M20 31v10.2c6.8 6.2 17.2 6.2 24 0V31l-12 6.3L20 31Z" fill="#e9e7ff"/>
+  <path d="M51.5 26v15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51.5" cy="44" r="3" fill="#ffe7a7"/>
+</svg>
