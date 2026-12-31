@@ -1,0 +1,44 @@
+name: Feature request
+description: Suggest an improvement or a new student tool.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We appreciate thoughtful ideas. Please describe the student problem the feature would solve.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      placeholder: As a student, I find it difficult to...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to happen?
+      placeholder: A useful solution could...
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who would benefit?
+      multiple: true
+      options:
+        - School students
+        - College students
+        - University students
+        - Teachers
+        - Everyone
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or extra context
+      description: Optional examples, sketches or relevant context.
+    validations:
+      required: false
