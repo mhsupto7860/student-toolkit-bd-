@@ -1,0 +1,65 @@
+name: Bug report
+description: Report something that is broken or behaving unexpectedly.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Student Toolkit BD. Please do not include passwords, tokens or private personal information.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which area is affected?
+      options:
+        - GPA Calculator
+        - Attendance Calculator
+        - Study Timer
+        - Study Planner
+        - Quick Notes
+        - Exam Countdown
+        - Language or Theme
+        - Layout or Navigation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly.
+      placeholder: I expected... but instead...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Click...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 131 on Android 15
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device or screen size
+      placeholder: Android phone, iPhone, Windows laptop...
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshot or additional context
+      description: Add a screenshot if it helps explain the problem.
+    validations:
+      required: false
